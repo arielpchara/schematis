@@ -1,6 +1,6 @@
-import { brandSchema } from '../core/brand-schema'
-import { getOutcome } from '../core/get-outcome'
-import type { Outcome, Schema } from '../core/result'
+import { brandSchema } from '../core/brand-schema.js'
+import { getOutcome } from '../core/get-outcome.js'
+import type { Outcome, Schema } from '../core/result.js'
 
 /**
  * After `schema` passes, convert the value and validate with `outSchema`.

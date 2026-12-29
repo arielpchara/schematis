@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { isArray } from '../types/is-array'
-import { isString } from '../types/is-string'
-import { hasMaxLength } from '../rules/has-max-length'
-import { hasMinLength } from '../rules/has-min-length'
-import { error } from './error'
-import { map } from './map'
-import { transform } from './transform'
+import { isArray } from '../types/is-array.js'
+import { isString } from '../types/is-string.js'
+import { hasMaxLength } from '../rules/has-max-length.js'
+import { hasMinLength } from '../rules/has-min-length.js'
+import { error } from './error.js'
+import { map } from './map.js'
+import { transform } from './transform.js'
 
 describe('transform', () => {
   const nameSchema = transform(

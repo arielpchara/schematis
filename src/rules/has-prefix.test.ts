@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { hasPrefix } from './has-prefix'
+import { hasPrefix } from './has-prefix.js'
 
 describe('hasPrefix', () => {
   it('requires a prefix', () => {

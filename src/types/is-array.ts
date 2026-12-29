@@ -1,13 +1,13 @@
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import { getOutcome } from '../core/get-outcome'
-import { isField } from '../core/is-field'
-import { isRule } from '../core/is-rule'
-import { isSchema } from '../core/is-schema'
-import { prefixPath } from '../core/prefix-path'
-import { runRules } from '../core/run-rules'
-import type { Field, Issue, Rule, Schema } from '../core/result'
-import { toIndex } from '../core/to-index'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import { getOutcome } from '../core/get-outcome.js'
+import { isField } from '../core/is-field.js'
+import { isRule } from '../core/is-rule.js'
+import { isSchema } from '../core/is-schema.js'
+import { prefixPath } from '../core/prefix-path.js'
+import { runRules } from '../core/run-rules.js'
+import type { Field, Issue, Rule, Schema } from '../core/result.js'
+import { toIndex } from '../core/to-index.js'
 
 /** Array schema. First schema is the item type; rules and `map(index)` follow. */
 export function isArray<T>(

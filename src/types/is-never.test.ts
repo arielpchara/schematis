@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isNever } from './is-never'
+import { isNever } from './is-never.js'
 
 describe('isNever', () => {
   it('rejects every value', () => {

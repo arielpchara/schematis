@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { coerceString } from './coerce-string'
+import { coerceString } from './coerce-string.js'
 
 describe('coerceString', () => {
   it('stringifies values', () => {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { isString } from '../types/is-string'
-import { error } from './error'
-import { refine } from './refine'
+import { isString } from '../types/is-string.js'
+import { error } from './error.js'
+import { refine } from './refine.js'
 
 describe('refine', () => {
   const schema = isString(

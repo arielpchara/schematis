@@ -1,4 +1,4 @@
-import type { FIELD, OUTCOME, RULE, SCHEMA, SHAPE } from './brand'
+import type { FIELD, OUTCOME, RULE, SCHEMA, SHAPE } from './brand.js'
 
 /** Nested path segments used internally (`['address', 0]`). */
 export type Path = Array<string | number>

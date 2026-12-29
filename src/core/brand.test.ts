@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { FIELD, OUTCOME, RULE, SCHEMA, SHAPE } from './brand'
+import { FIELD, OUTCOME, RULE, SCHEMA, SHAPE } from './brand.js'
 
 describe('brand', () => {
   it('uses global symbols so ESM and CJS copies match', () => {

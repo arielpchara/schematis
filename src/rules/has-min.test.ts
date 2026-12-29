@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { hasMin } from './has-min'
+import { hasMin } from './has-min.js'
 
 describe('hasMin', () => {
   it('accepts values at or above the bound', () => {

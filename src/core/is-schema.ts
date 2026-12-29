@@ -1,5 +1,5 @@
-import { SCHEMA } from './brand'
-import type { Schema } from './result'
+import { SCHEMA } from './brand.js'
+import type { Schema } from './result.js'
 
 /** Type guard for branded schemas. */
 export function isSchema(value: unknown): value is Schema<unknown> {

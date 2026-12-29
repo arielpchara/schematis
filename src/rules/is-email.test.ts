@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isEmail } from './is-email'
+import { isEmail } from './is-email.js'
 
 describe('isEmail', () => {
   it('validates emails', () => {

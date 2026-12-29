@@ -1,4 +1,4 @@
-import { defineType } from '../core/define-type'
+import { defineType } from '../core/define-type.js'
 
 /** Schema for JSON `null`. */
 export const isNull = defineType(

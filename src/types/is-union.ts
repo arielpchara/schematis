@@ -1,7 +1,7 @@
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import { getOutcome } from '../core/get-outcome'
-import type { Infer, Schema } from '../core/result'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import { getOutcome } from '../core/get-outcome.js'
+import type { Infer, Schema } from '../core/result.js'
 
 /** First matching schema wins; otherwise the last failure. */
 export function isUnion<S extends Schema<unknown>[]>(

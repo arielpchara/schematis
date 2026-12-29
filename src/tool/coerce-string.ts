@@ -1,7 +1,7 @@
-import { brandSchema } from '../core/brand-schema'
-import { getOutcome } from '../core/get-outcome'
-import type { Schema } from '../core/result'
-import { isString } from '../types/is-string'
+import { brandSchema } from '../core/brand-schema.js'
+import { getOutcome } from '../core/get-outcome.js'
+import type { Schema } from '../core/result.js'
+import { isString } from '../types/is-string.js'
 
 /** `String(value)` then validate with `schema`. `undefined` is not converted. */
 export function coerceString(

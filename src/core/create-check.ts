@@ -1,7 +1,7 @@
-import { OUTCOME } from './brand'
-import { formatPath } from './format-path'
-import type { Check, Outcome } from './result'
-import { toPublicError } from './to-public-error'
+import { OUTCOME } from './brand.js'
+import { formatPath } from './format-path.js'
+import type { Check, Outcome } from './result.js'
+import { toPublicError } from './to-public-error.js'
 
 /** Build the public check object (`isValid`, `assert`, `getParsed`, `getErrors`). */
 export function createCheck<T>(outcome: Outcome<T>): Check<T> {

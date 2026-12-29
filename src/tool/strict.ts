@@ -1,9 +1,9 @@
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import { getOutcome } from '../core/get-outcome'
-import { getShape } from '../core/get-shape'
-import { isPlainObject } from '../core/is-plain-object'
-import type { Issue, ObjectSchema, Schema } from '../core/result'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import { getOutcome } from '../core/get-outcome.js'
+import { getShape } from '../core/get-shape.js'
+import { isPlainObject } from '../core/is-plain-object.js'
+import type { Issue, ObjectSchema, Schema } from '../core/result.js'
 
 /** Reject object keys that are not in the `isObject` shape. */
 export function strict<T>(schema: ObjectSchema<T>): Schema<T> {

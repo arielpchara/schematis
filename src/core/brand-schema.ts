@@ -1,6 +1,6 @@
-import { SCHEMA } from './brand'
-import { createCheck } from './create-check'
-import type { Outcome, Schema } from './result'
+import { SCHEMA } from './brand.js'
+import { createCheck } from './create-check.js'
+import type { Outcome, Schema } from './result.js'
 
 /** Wrap an outcome function as a branded {@link Schema}. */
 export function brandSchema<T>(

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { hasMaxLength } from './has-max-length'
+import { hasMaxLength } from './has-max-length.js'
 
 describe('hasMaxLength', () => {
   it('accepts strings short enough', () => {

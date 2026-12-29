@@ -1,4 +1,4 @@
-import { defineType } from '../core/define-type'
+import { defineType } from '../core/define-type.js'
 
 /** Schema for integers (`Number.isInteger`). */
 export const isInteger = defineType(

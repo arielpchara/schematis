@@ -1,6 +1,6 @@
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import type { Schema } from '../core/result'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import type { Schema } from '../core/result.js'
 
 /** Schema that accepts only `undefined`. */
 export function isUndefined(): Schema<undefined> {

@@ -11,7 +11,7 @@ export {
   coerceNumber,
   coerceBoolean,
   optional
-} from './tool/index'
+} from './tool/index.js'
 export {
   isString,
   isNumber,
@@ -28,7 +28,7 @@ export {
   isUnknown,
   isUndefined,
   isNever
-} from './types/index'
+} from './types/index.js'
 export {
   hasMatch,
   hasMin,
@@ -52,7 +52,7 @@ export {
   isIpv6,
   isHex,
   isBase64
-} from './rules/index'
+} from './rules/index.js'
 export type {
   Check,
   PublicError,
@@ -63,4 +63,4 @@ export type {
   Field,
   ObjectSchema,
   Infer
-} from './core/result'
+} from './core/result.js'

@@ -1,8 +1,8 @@
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import { getOutcome } from '../core/get-outcome'
-import { prefixPath } from '../core/prefix-path'
-import type { Infer, Issue, Schema } from '../core/result'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import { getOutcome } from '../core/get-outcome.js'
+import { prefixPath } from '../core/prefix-path.js'
+import type { Infer, Issue, Schema } from '../core/result.js'
 
 type TupleOf<S extends Schema<unknown>[]> = {
   [I in keyof S]: Infer<S[I]>

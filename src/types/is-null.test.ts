@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { isNull } from './is-null'
-import { optional } from '../tool/optional'
+import { isNull } from './is-null.js'
+import { optional } from '../tool/optional.js'
 
 describe('isNull', () => {
   const schema = isNull()

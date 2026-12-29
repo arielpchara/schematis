@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { isLiteral } from './is-literal'
-import { optional } from '../tool/optional'
+import { isLiteral } from './is-literal.js'
+import { optional } from '../tool/optional.js'
 
 describe('isLiteral', () => {
   const schema = isLiteral('red', 'green')()

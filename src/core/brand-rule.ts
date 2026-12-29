@@ -1,5 +1,5 @@
-import { RULE } from './brand'
-import type { Issue, Rule } from './result'
+import { RULE } from './brand.js'
+import type { Issue, Rule } from './result.js'
 
 /** Mark a function as a branded {@link Rule}. */
 export function brandRule(rule: (value: unknown) => Issue[]): Rule {

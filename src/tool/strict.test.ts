@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { map } from './map'
-import { isObject } from '../types/is-object'
-import { isString } from '../types/is-string'
-import { strict } from './strict'
+import { map } from './map.js'
+import { isObject } from '../types/is-object.js'
+import { isString } from '../types/is-string.js'
+import { strict } from './strict.js'
 
 describe('strict', () => {
   const schema = strict(isObject(map('name', isString())))

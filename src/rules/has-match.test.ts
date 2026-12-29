@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { hasMatch } from './has-match'
+import { hasMatch } from './has-match.js'
 
 describe('hasMatch', () => {
   it('matches a regexp', () => {

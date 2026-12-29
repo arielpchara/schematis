@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { isBoolean } from './is-boolean'
-import { isNumber } from './is-number'
-import { isString } from './is-string'
-import { isTuple } from './is-tuple'
+import { isBoolean } from './is-boolean.js'
+import { isNumber } from './is-number.js'
+import { isString } from './is-string.js'
+import { isTuple } from './is-tuple.js'
 
 describe('isTuple', () => {
   const schema = isTuple(isString(), isNumber(), isBoolean())

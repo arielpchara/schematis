@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isUnknown } from './is-unknown'
+import { isUnknown } from './is-unknown.js'
 
 describe('isUnknown', () => {
   it('accepts any value', () => {

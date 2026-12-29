@@ -1,7 +1,7 @@
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import { getOutcome } from '../core/get-outcome'
-import type { Schema } from '../core/result'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import { getOutcome } from '../core/get-outcome.js'
+import type { Schema } from '../core/result.js'
 
 /** Allow `null` or `undefined` in addition to the inner schema. */
 export function nullish<T>(

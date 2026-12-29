@@ -1,11 +1,11 @@
-import { SHAPE } from '../core/brand'
-import { brandRule } from '../core/brand-rule'
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import { getOutcome } from '../core/get-outcome'
-import { getShape } from '../core/get-shape'
-import { isRule } from '../core/is-rule'
-import type { Issue, ObjectSchema, Rule, Schema } from '../core/result'
+import { SHAPE } from '../core/brand.js'
+import { brandRule } from '../core/brand-rule.js'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import { getOutcome } from '../core/get-outcome.js'
+import { getShape } from '../core/get-shape.js'
+import { isRule } from '../core/is-rule.js'
+import type { Issue, ObjectSchema, Rule, Schema } from '../core/result.js'
 
 const TYPE_CODES = new Set([
   'string',

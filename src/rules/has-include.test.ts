@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { hasInclude } from './has-include'
+import { hasInclude } from './has-include.js'
 
 describe('hasInclude', () => {
   it('requires a substring', () => {

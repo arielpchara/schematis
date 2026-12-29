@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { defineType } from './define-type'
-import { hasMin } from '../rules/has-min'
-import { optional } from '../tool/optional'
+import { defineType } from './define-type.js'
+import { hasMin } from '../rules/has-min.js'
+import { optional } from '../tool/optional.js'
 
 const isFiniteNumber = defineType(
   'number',

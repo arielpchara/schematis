@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { error, map, transform } from './tool/index'
+import { error, map, transform } from './tool/index.js'
 import {
   isArray,
   isBoolean,
@@ -7,14 +7,14 @@ import {
   isNumber,
   isObject,
   isString
-} from './types/index'
+} from './types/index.js'
 import {
   hasMatch,
   hasMax,
   hasMaxLength,
   hasMin,
   hasMinLength
-} from './rules/index'
+} from './rules/index.js'
 
 describe('schematis', () => {
   const nameSchema = transform(

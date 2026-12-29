@@ -1,5 +1,5 @@
-import { FIELD } from './brand'
-import type { Field } from './result'
+import { FIELD } from './brand.js'
+import type { Field } from './result.js'
 
 /** Type guard for {@link Field} from `map`. */
 export function isField(

@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 /** String: `RegExp.test` or exact string equality. */
 export function hasMatch(pattern: string | RegExp) {

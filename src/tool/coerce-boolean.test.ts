@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { coerceBoolean } from './coerce-boolean'
+import { coerceBoolean } from './coerce-boolean.js'
 
 describe('coerceBoolean', () => {
   it('uses Boolean()', () => {

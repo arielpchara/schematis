@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { isNumber } from '../types/is-number'
-import { nullish } from './nullish'
+import { isNumber } from '../types/is-number.js'
+import { nullish } from './nullish.js'
 
 describe('nullish', () => {
   const schema = nullish(isNumber())

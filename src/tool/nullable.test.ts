@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { isString } from '../types/is-string'
-import { nullable } from './nullable'
+import { isString } from '../types/is-string.js'
+import { nullable } from './nullable.js'
 
 describe('nullable', () => {
   const schema = nullable(isString())

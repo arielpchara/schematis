@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { FIELD } from '../core/brand'
-import { isField } from '../core/is-field'
-import { isString } from '../types/is-string'
-import { hasMatch } from '../rules/has-match'
-import { map } from './map'
+import { FIELD } from '../core/brand.js'
+import { isField } from '../core/is-field.js'
+import { isString } from '../types/is-string.js'
+import { hasMatch } from '../rules/has-match.js'
+import { map } from './map.js'
 
 describe('map', () => {
   it('binds a key to a schema', () => {
