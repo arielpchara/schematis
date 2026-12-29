@@ -1,4 +1,4 @@
-import { defineType } from '../core/define-type'
+import { defineType } from '../core/define-type.js'
 
 /** Schema for one or more literal values. Call the result to add rules: `isLiteral('a')()`. */
 export function isLiteral<const T extends string | number | boolean | null>(

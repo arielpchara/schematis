@@ -1,4 +1,4 @@
-import { defineType } from '../core/define-type'
+import { defineType } from '../core/define-type.js'
 
 /** Schema for finite numbers (`NaN` / `Infinity` fail). */
 export const isNumber = defineType(

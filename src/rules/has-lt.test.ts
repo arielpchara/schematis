@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { hasLt } from './has-lt'
+import { hasLt } from './has-lt.js'
 
 describe('hasLt', () => {
   it('is exclusive', () => {

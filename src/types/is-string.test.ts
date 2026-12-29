@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { isString } from './is-string'
-import { optional } from '../tool/optional'
+import { isString } from './is-string.js'
+import { optional } from '../tool/optional.js'
 
 describe('isString', () => {
   const schema = isString()

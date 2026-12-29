@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { isNumber } from './is-number'
-import { isRecord } from './is-record'
-import { isString } from './is-string'
+import { isNumber } from './is-number.js'
+import { isRecord } from './is-record.js'
+import { isString } from './is-string.js'
 
 describe('isRecord', () => {
   const schema = isRecord(isString(), isNumber())

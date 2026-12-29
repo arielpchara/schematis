@@ -1,9 +1,9 @@
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import { getOutcome } from '../core/get-outcome'
-import { isPlainObject } from '../core/is-plain-object'
-import { prefixPath } from '../core/prefix-path'
-import type { Issue, Schema } from '../core/result'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import { getOutcome } from '../core/get-outcome.js'
+import { isPlainObject } from '../core/is-plain-object.js'
+import { prefixPath } from '../core/prefix-path.js'
+import type { Issue, Schema } from '../core/result.js'
 
 /** Dictionary object: every key and value is validated. */
 export function isRecord<V>(

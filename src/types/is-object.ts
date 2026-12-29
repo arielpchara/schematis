@@ -1,13 +1,13 @@
-import { SHAPE } from '../core/brand'
-import { brandSchema } from '../core/brand-schema'
-import { createOutcome } from '../core/create-outcome'
-import { getOutcome } from '../core/get-outcome'
-import { isField } from '../core/is-field'
-import { isPlainObject } from '../core/is-plain-object'
-import { isRule } from '../core/is-rule'
-import { prefixPath } from '../core/prefix-path'
-import { runRules } from '../core/run-rules'
-import type { Field, Issue, ObjectSchema, Rule } from '../core/result'
+import { SHAPE } from '../core/brand.js'
+import { brandSchema } from '../core/brand-schema.js'
+import { createOutcome } from '../core/create-outcome.js'
+import { getOutcome } from '../core/get-outcome.js'
+import { isField } from '../core/is-field.js'
+import { isPlainObject } from '../core/is-plain-object.js'
+import { isRule } from '../core/is-rule.js'
+import { prefixPath } from '../core/prefix-path.js'
+import { runRules } from '../core/run-rules.js'
+import type { Field, Issue, ObjectSchema, Rule } from '../core/result.js'
 
 type ObjectShape<A extends Array<Field<string, unknown> | Rule>> = {
   [F in Extract<A[number], Field<string, unknown>> as F['key']]: F extends Field<

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isNonnegative } from './is-nonnegative'
+import { isNonnegative } from './is-nonnegative.js'
 
 describe('isNonnegative', () => {
   it('allows zero', () => {

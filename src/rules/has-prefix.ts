@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 /** String must start with `prefix`. */
 export function hasPrefix(prefix: string) {

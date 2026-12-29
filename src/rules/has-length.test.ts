@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { hasLength } from './has-length'
+import { hasLength } from './has-length.js'
 
 describe('hasLength', () => {
   it('checks string and array length', () => {

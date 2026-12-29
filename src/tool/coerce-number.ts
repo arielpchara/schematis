@@ -1,7 +1,7 @@
-import { brandSchema } from '../core/brand-schema'
-import { getOutcome } from '../core/get-outcome'
-import type { Schema } from '../core/result'
-import { isNumber } from '../types/is-number'
+import { brandSchema } from '../core/brand-schema.js'
+import { getOutcome } from '../core/get-outcome.js'
+import type { Schema } from '../core/result.js'
+import { isNumber } from '../types/is-number.js'
 
 /** `Number(value)` then validate with `schema`. `undefined` is not converted. */
 export function coerceNumber(

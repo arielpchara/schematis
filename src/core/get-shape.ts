@@ -1,5 +1,5 @@
-import { SHAPE } from './brand'
-import type { Schema } from './result'
+import { SHAPE } from './brand.js'
+import type { Schema } from './result.js'
 
 /** Field keys stored on an `isObject` schema (used by `strict`). */
 export function getShape(schema: Schema<unknown>): string[] | undefined {

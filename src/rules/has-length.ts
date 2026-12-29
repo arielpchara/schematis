@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 /** String or array `.length` must equal `n`. */
 export function hasLength(n: number) {

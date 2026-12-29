@@ -1,4 +1,4 @@
-import { defineType } from '../core/define-type'
+import { defineType } from '../core/define-type.js'
 
 /** Schema that accepts any value. */
 export const isUnknown = defineType(

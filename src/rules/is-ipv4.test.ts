@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isIpv4 } from './is-ipv4'
+import { isIpv4 } from './is-ipv4.js'
 
 describe('isIpv4', () => {
   it('validates dotted quads', () => {

@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest'
-import { isEmail } from '../rules/is-email'
-import { hasMin } from '../rules/has-min'
-import { isNumber } from '../types/is-number'
-import { isObject } from '../types/is-object'
-import { isString } from '../types/is-string'
-import { isUnion } from '../types/is-union'
-import { error } from './error'
-import { map } from './map'
-import { strict } from './strict'
+import { isEmail } from '../rules/is-email.js'
+import { hasMin } from '../rules/has-min.js'
+import { isNumber } from '../types/is-number.js'
+import { isObject } from '../types/is-object.js'
+import { isString } from '../types/is-string.js'
+import { isUnion } from '../types/is-union.js'
+import { error } from './error.js'
+import { map } from './map.js'
+import { strict } from './strict.js'
 
 describe('error', () => {
   const schema = error(

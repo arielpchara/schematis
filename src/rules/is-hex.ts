@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 const hexPattern = /^[0-9a-f]+$/i
 

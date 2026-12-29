@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { isString } from '../types/is-string'
-import { withDefault } from './with-default'
+import { isString } from '../types/is-string.js'
+import { withDefault } from './with-default.js'
 
 describe('withDefault', () => {
   const schema = withDefault(isString(), 'anon')

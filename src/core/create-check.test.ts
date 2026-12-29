@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { createCheck } from './create-check'
-import { createOutcome } from './create-outcome'
+import { createCheck } from './create-check.js'
+import { createOutcome } from './create-outcome.js'
 
 describe('createCheck', () => {
   it('is valid when there are no issues', () => {

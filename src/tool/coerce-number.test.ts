@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { coerceNumber } from './coerce-number'
+import { coerceNumber } from './coerce-number.js'
 
 describe('coerceNumber', () => {
   it('coerces numeric strings', () => {

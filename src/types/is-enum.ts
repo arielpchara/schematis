@@ -1,4 +1,4 @@
-import { defineType } from '../core/define-type'
+import { defineType } from '../core/define-type.js'
 
 /** Schema for a fixed set of strings. Call the result to add rules: `isEnum(['a'])()`. */
 export function isEnum<const T extends readonly string[]>(values: T) {

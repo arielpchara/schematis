@@ -1,7 +1,7 @@
-import { brandSchema } from './brand-schema'
-import { createOutcome } from './create-outcome'
-import type { Rule, Schema } from './result'
-import { runRules } from './run-rules'
+import { brandSchema } from './brand-schema.js'
+import { createOutcome } from './create-outcome.js'
+import type { Rule, Schema } from './result.js'
+import { runRules } from './run-rules.js'
 
 /**
  * Build a primitive type factory: `(...rules) => Schema`.

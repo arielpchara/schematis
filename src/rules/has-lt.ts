@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 /** Number must be strictly less than `n`. */
 export function hasLt(n: number) {

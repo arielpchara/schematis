@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { map } from '../tool/map'
-import { isNumber } from './is-number'
-import { isObject } from './is-object'
-import { isString } from './is-string'
-import { optional } from '../tool/optional'
+import { map } from '../tool/map.js'
+import { isNumber } from './is-number.js'
+import { isObject } from './is-object.js'
+import { isString } from './is-string.js'
+import { optional } from '../tool/optional.js'
 
 describe('isObject', () => {
   const schema = isObject(map('place', isString()), map('n', isNumber()))

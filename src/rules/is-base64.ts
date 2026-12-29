@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 const base64Pattern = /^[A-Za-z0-9+/]*={0,2}$/
 

@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 /** Number must be a multiple of `n`. */
 export function isMultipleOf(n: number) {

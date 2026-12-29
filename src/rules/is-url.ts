@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 /** String must be an `http:` or `https:` URL. */
 export function isUrl() {

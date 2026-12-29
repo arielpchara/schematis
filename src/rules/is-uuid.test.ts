@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isUuid } from './is-uuid'
+import { isUuid } from './is-uuid.js'
 
 describe('isUuid', () => {
   it('validates uuid v4-style ids', () => {

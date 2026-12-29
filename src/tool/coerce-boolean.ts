@@ -1,7 +1,7 @@
-import { brandSchema } from '../core/brand-schema'
-import { getOutcome } from '../core/get-outcome'
-import type { Schema } from '../core/result'
-import { isBoolean } from '../types/is-boolean'
+import { brandSchema } from '../core/brand-schema.js'
+import { getOutcome } from '../core/get-outcome.js'
+import type { Schema } from '../core/result.js'
+import { isBoolean } from '../types/is-boolean.js'
 
 /** `Boolean(value)` then validate with `schema`. `undefined` is not converted. */
 export function coerceBoolean(

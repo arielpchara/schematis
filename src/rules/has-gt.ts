@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 /** Number must be strictly greater than `n`. */
 export function hasGt(n: number) {

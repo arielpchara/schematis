@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
-import { map } from '../tool/map'
-import { hasMatch } from '../rules/has-match'
-import { hasMinLength } from '../rules/has-min-length'
-import { isArray } from './is-array'
-import { isNumber } from './is-number'
-import { isString } from './is-string'
+import { map } from '../tool/map.js'
+import { hasMatch } from '../rules/has-match.js'
+import { hasMinLength } from '../rules/has-min-length.js'
+import { isArray } from './is-array.js'
+import { isNumber } from './is-number.js'
+import { isString } from './is-string.js'
 
 describe('isArray', () => {
   it('accepts an array of items', () => {

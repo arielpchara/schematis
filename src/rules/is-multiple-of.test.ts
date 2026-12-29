@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isMultipleOf } from './is-multiple-of'
+import { isMultipleOf } from './is-multiple-of.js'
 
 describe('isMultipleOf', () => {
   it('checks remainder', () => {

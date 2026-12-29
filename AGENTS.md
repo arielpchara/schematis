@@ -16,6 +16,7 @@ npm run typecheck
 npm run lint
 npm run build     # vite lib, ESM + CJS
 npm run test:cjs  # require() smoke test (after build)
+npm run test:types # builds, packs, type-checks a NodeNext consumer
 ```
 
 Node LTS (`lts/*`, engines `>=24`). `"type": "module"` with dual `import` / `require` exports.

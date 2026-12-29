@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isEnum } from './is-enum'
+import { isEnum } from './is-enum.js'
 
 describe('isEnum', () => {
   const schema = isEnum(['Salmon', 'Tuna'] as const)()

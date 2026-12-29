@@ -1,4 +1,4 @@
-import { brandRule } from '../core/brand-rule'
+import { brandRule } from '../core/brand-rule.js'
 
 /** String or array `.length` must be `>= n`. */
 export function hasMinLength(n: number) {
